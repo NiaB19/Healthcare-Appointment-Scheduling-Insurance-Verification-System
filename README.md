@@ -1,332 +1,191 @@
-🏥 # Healthcare Appointment Scheduling & Insurance Verification Platform
+# CareFlow
+
+## Healthcare Appointment Scheduling & Insurance Verification Platform
+
+**End-to-End Product Management, Project Management & Systems Analysis Case Study**
+
+---
 
 ## Overview
 
-This project is a product case study for a proposed healthcare platform that streamlines appointment scheduling and insurance verification for hospitals. The project follows the product development lifecycle from identifying the business problem and gathering stakeholder requirements to defining product requirements, planning implementation, and designing the system architecture.
+CareFlow is a conceptual healthcare platform designed to improve how hospitals manage appointment scheduling and insurance verification. This project follows the complete Software Development Life Cycle (SDLC), from identifying a business problem and evaluating feasibility to defining requirements, designing the system, planning implementation, and preparing for deployment.
 
-Rather than developing the software, this project focuses on product strategy, systems analysis, requirements engineering, and cross-functional planning to demonstrate how a digital healthcare product would be designed before development begins.
+This repository showcases professional documentation commonly produced by Product Managers, Project Managers, Business Analysts, and Systems Analysts during the planning and design phases of software development.
 
----
-
-## Problem
-
-Many hospitals still rely on phone calls and manual administrative processes for appointment scheduling and insurance verification. These workflows create long wait times for patients, increase administrative workload, delay appointment confirmations, and introduce scheduling errors.
-
-Patients often cannot verify insurance eligibility before scheduling an appointment, while staff must manually coordinate provider availability and insurance coverage, resulting in operational inefficiencies and reduced patient satisfaction.
+> **Note:** This repository contains a conceptual case study created for educational and portfolio purposes. It is not a deployed production system.
 
 ---
 
-## Product Vision
+## Problem Statement
 
-Design a centralized digital platform that enables patients to easily schedule appointments, verify insurance coverage, and manage upcoming visits while providing hospital staff with efficient scheduling and provider management tools.
+Many healthcare organizations rely on manual scheduling and insurance verification processes, leading to:
 
-The goal is to improve the patient experience, reduce manual administrative work, and create a scalable platform that supports efficient healthcare operations.
-
----
-
-# Product Goals
-
-- Simplify appointment scheduling
-- Reduce administrative workload
-- Improve scheduling accuracy
-- Verify insurance before appointments
-- Improve patient satisfaction
-- Reduce scheduling delays
-- Create a secure and user-friendly healthcare platform
+- Long patient wait times
+- High administrative workload
+- Scheduling conflicts
+- Insurance verification delays
+- Increased risk of human error
+- Lower patient satisfaction
 
 ---
 
-# Target Users
+## Proposed Solution
 
-### Patients
+CareFlow is a cloud-based platform designed to centralize appointment scheduling and insurance verification through a secure web application.
 
-Patients need a convenient way to:
+### Proposed Features
 
-- Create an account
-- Schedule appointments online
-- View provider availability
-- Cancel or reschedule appointments
-- Verify insurance coverage
-- Receive appointment confirmations
-
-### Hospital Staff
-
-Staff need tools to:
-
-- Manage provider schedules
-- Modify appointments
-- Track patient appointments
-- Maintain accepted insurance providers
-- Reduce time spent on manual scheduling
-
-### Healthcare Providers
-
-Providers need to:
-
-- View appointment schedules
-- Update availability
-- Prepare for upcoming patient visits
-
-### Insurance Providers
-
-Insurance providers verify patient eligibility and return coverage information to the system.
-
----
-
-# User Pain Points
-
-| User | Pain Point |
-|-------|------------|
-| Patients | Long phone wait times |
-| Patients | Limited appointment availability visibility |
-| Patients | Unable to verify insurance before visits |
-| Hospital Staff | High volume of scheduling calls |
-| Hospital Staff | Manual insurance verification |
-| Providers | Scheduling conflicts |
-| Hospital Administration | Administrative inefficiencies |
-
----
-
-# Proposed Solution
-
-The proposed platform integrates appointment scheduling and insurance verification into one centralized system.
-
-### Core Features
-
-- Patient account management
-- Secure authentication
-- Appointment scheduling
-- Appointment cancellation
-- Appointment rescheduling
-- Provider availability management
-- Insurance verification
-- Appointment confirmations
-- Patient record access
-- Administrative scheduling dashboard
-
----
-
-# MVP (Minimum Viable Product)
-
-## Must Have
-
-- User authentication
-- Patient accounts
 - Online appointment scheduling
-- Appointment cancellation
-- Appointment rescheduling
-- Provider schedule management
-- Insurance verification
-- Appointment confirmation notifications
-
-## Future Enhancements
-
-- SMS reminders
-- Calendar integration
-- Mobile application
-- Waitlist management
-- Telehealth integration
-- AI-powered appointment recommendations
-- Analytics dashboard
+- Appointment rescheduling and cancellation
+- Real-time insurance eligibility verification
+- Patient portal
+- Staff dashboard
+- Provider scheduling
+- Automated appointment confirmations
+- Administrative reporting
+- Secure role-based authentication
+- HIPAA-conscious system design
 
 ---
 
 # My Role
 
-Worked as part of a team to design the product from concept through implementation planning.
+As part of a three-person team, I contributed to the planning, analysis, and documentation of the product throughout the SDLC.
 
-My responsibilities included:
+My work included:
 
-- Conducting business and workflow analysis
-- Defining product scope
-- Gathering stakeholder requirements
-- Writing functional requirements
-- Writing non-functional requirements
-- Developing user stories
-- Creating process documentation
-- Designing system workflows
-- Planning implementation activities
-- Supporting project management documentation
-- Evaluating product risks and mitigation strategies
-
----
-
-# Product Management Deliverables
-
-## Product Discovery
-
-- Business case
-- Problem statement
-- Opportunity analysis
-- Competitive considerations
-- Success metrics
-- Alternative solution analysis
-
-## Requirements Engineering
-
-- Functional requirements
-- Non-functional requirements
-- User stories
-- Business rules
-- Product scope
-
-## Product Design
-
-- Functional Decomposition Diagram
-- Context Diagram
-- Data Flow Diagrams
-- Object-Oriented Model
-- Entity Relationships
-- Use Case Diagram
-- Sequence Diagrams
-- Activity Diagrams
-- State Transition Diagrams
-
-## Project Planning
-
-- Work Breakdown Structure (WBS)
-- Gantt Chart
-- PERT / CPM Network Diagram
-- Critical Path Analysis
-- Risk Management Plan
-- Project Milestones
-- Implementation Strategy
+- Product strategy
+- Business case development
+- Product discovery
+- Requirements gathering
+- User story creation
+- Project planning
+- Risk analysis
+- Systems analysis
+- Process modeling
+- Interface planning
+- Testing strategy
+- Implementation planning
+- Technical documentation
 
 ---
 
-# Example User Stories
+# SDLC Deliverables
 
-- As a patient, I want to create an account so that I can schedule appointments online.
-- As a patient, I want to verify my insurance coverage before my appointment.
-- As a patient, I want to cancel or reschedule appointments without calling the hospital.
-- As a hospital employee, I want to manage provider schedules to reduce scheduling conflicts.
-- As a physician, I want to view upcoming appointments so I can prepare for patient visits.
-
----
-
-# Product Decisions
-
-### Why combine scheduling and insurance verification?
-
-Instead of requiring patients to navigate separate systems, integrating appointment scheduling with insurance verification creates a smoother user experience while reducing administrative work and minimizing scheduling delays.
-
-### Why prioritize appointment scheduling?
-
-Appointment scheduling represents the highest-frequency user workflow and directly impacts both patient satisfaction and operational efficiency.
-
-### Features intentionally excluded from the MVP
-
-- Billing
-- Electronic Medical Records (EMR)
-- Telehealth
-- Advanced analytics
-- AI scheduling assistance
-
-These features were deferred to reduce implementation complexity and focus on solving the core scheduling problem first.
+| Phase | Deliverable | Focus |
+|--------|-------------|-------|
+| 01 | Product Vision & Business Case | Product strategy, business justification, opportunity assessment |
+| 02 | Preliminary Investigation Report (PIR) | Feasibility analysis, SWOT, workflow analysis, cost-benefit analysis |
+| 03 | Project Management Plan (PMP) | Scope, WBS, scheduling, milestones, risk management |
+| 04 | System Requirements Document (SRD) | Functional requirements, non-functional requirements, user stories |
+| 05 | System Requirements & Logical Model | Functional decomposition, DFDs, logical modeling |
+| 06 | System Analysis & Design Specification | Object-oriented analysis, use cases, sequence diagrams, activity diagrams |
+| 07 | System Design, UX & Implementation Plan | UI design, testing, training, deployment planning |
 
 ---
 
-# Success Metrics
+# Repository Structure
 
-The following KPIs would be used to evaluate product success after launch:
+```
+careflow-healthcare-platform/
 
-| Metric | Goal |
-|---------|------|
-| Online appointment booking rate | Increase |
-| Administrative scheduling workload | Decrease |
-| Appointment scheduling time | Decrease |
-| Insurance verification time | Decrease |
-| Scheduling errors | Decrease |
-| Patient satisfaction | Increase |
-| Appointment completion rate | Increase |
-
----
-
-# Product Roadmap
-
-## Phase 1
-
-- User authentication
-- Appointment scheduling
-- Provider scheduling
-- Insurance verification
-
-## Phase 2
-
-- Appointment reminders
-- Calendar integration
-- Reporting dashboard
-- Enhanced provider tools
-
-## Phase 3
-
-- Mobile application
-- Telehealth support
-- AI scheduling assistant
-- Predictive analytics
+├── docs/
+│   ├── 01_Product_Vision_and_Business_Case.pdf
+│   ├── 02_Preliminary_Investigation_Report_(PIR).pdf
+│   ├── 03_Project_Management_Plan_(PMP).pdf
+│   ├── 04_System_Requirements_Document_(SRD).pdf
+│   ├── 05_System_Requirements_and_Logical_Model.pdf
+│   ├── 06_System_Analysis_and_Design_Specification.pdf
+│   └── 07_System_Design_UX_and_Implementation_Plan.pdf
+│
+├── assets/
+└── README.md
+```
 
 ---
 
 # Skills Demonstrated
 
-- Product Management
+### Product Management
+
 - Product Strategy
-- Business Analysis
-- Systems Analysis
-- Requirements Engineering
-- User Story Development
-- Agile SDLC
+- Product Discovery
+- Opportunity Assessment
+- Business Case Development
 - Stakeholder Analysis
-- Process Mapping
-- UML Modeling
+- Requirements Prioritization
+- User Story Development
+
+### Project Management
+
+- SDLC Planning
+- Work Breakdown Structure (WBS)
+- Project Scheduling
 - Risk Management
-- Project Planning
-- Technical Documentation
-- Cross-functional Collaboration
+- Scope Definition
+- Feasibility Analysis
+
+### Business & Systems Analysis
+
+- Functional Requirements
+- Non-Functional Requirements
+- Process Modeling
+- Functional Decomposition
+- Data Flow Diagrams (DFDs)
+- Object-Oriented Analysis
+- Use Cases
+- Activity Diagrams
+- Sequence Diagrams
+- Data Dictionary
+
+### UX & Solution Design
+
+- Wireframing
+- Interface Design
+- User Experience Planning
+- Acceptance Criteria
+- Testing Strategy
+- User Training
+- Deployment Planning
 
 ---
 
-# Repository Contents
+# Proposed Technology Stack
 
-```
-docs/
-├── Business Case
-├── Project Management Plan
-├── System Requirements Document
-├── Logical System Models
-├── UML Diagrams
-└── Final Recommendation
-
-images/
-├── User Flow
-├── Context Diagram
-├── Data Flow Diagram
-├── Use Case Diagram
-└── System Architecture
-```
+- Amazon Web Services (AWS)
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- PHP
+- MySQL
+- REST APIs
+- HTTPS Encryption
+- Role-Based Access Control
+- Multi-Factor Authentication
 
 ---
 
-# What I Learned
+# Documentation
 
-This project strengthened my ability to translate business problems into product requirements by balancing user needs, technical constraints, and organizational goals. It also reinforced the importance of stakeholder communication, prioritization, risk management, and structured planning throughout the product development lifecycle.
-
----
-
-## Future Improvements
-
-If this product were to move into development, I would expand the platform with:
-
-- Mobile applications
-- AI-assisted scheduling recommendations
-- Calendar synchronization
-- Automated reminders
-- Provider analytics dashboards
-- Patient waitlist optimization
-- Telehealth integration
+- 📄 Product Vision & Business Case
+- 📄 Preliminary Investigation Report
+- 📄 Project Management Plan
+- 📄 System Requirements Document
+- 📄 System Requirements & Logical Model
+- 📄 System Analysis & Design Specification
+- 📄 System Design, UX & Implementation Plan
 
 ---
 
-## Disclaimer
+# Key Takeaways
 
-This repository contains a product design and systems analysis case study created for educational purposes. The project demonstrates product management, business analysis, and systems design methodologies and does not include a production software implementation.
+This project demonstrates the end-to-end planning and design of a healthcare software platform using industry-standard product management, project management, and systems analysis practices. It emphasizes structured documentation, stakeholder-focused planning, and solution design prior to software development.
+
+---
+
+## Team
+
+- Nia Bardavelidze
+- Yahya Nawaz
+- Jillian Suarez
